@@ -46,9 +46,6 @@ How to Run the Project
 4. Make sure the required dataset files are available.
 5. Run the notebook cells to execute the project.
 
-Team Members
-
-* Add team member names here.
 
 Course
 
